@@ -1,24 +1,17 @@
-# Privacy Policy – SaveChat – for Gemini & AI Studio
+# Privacy Policy – SaveChat for Gemini & AI Studio
 
-**TL;DR:** We don’t collect or share your data. Full policy below.
+Updated 14 December 2026
 
-## What the extension does  
-SaveChat reads the chat currently open on `gemini.google.com` or `aistudio.google.com`, converts it to the file format you choose, and downloads it to your computer.
+**Exports.** SaveChat exports chats in your browser and may load images from their original hosts. Folders, pins and saved prompts stay in your browser. Chrome may sync settings.
 
-## Data collection  
-The extension does **not** collect, transmit, or store:  
-- Personal information  
-- Chat content  
-- Browsing history  
-- Analytics or telemetry
+**Online tools.** Send to Gemini inserts selected text into Gemini. Enhance Prompt sends your prompt through our server to Google’s Gemini API for rewriting.
 
-All processing happens locally in your browser.
+**Premium.** Our server checks subscription status using an installation ID and, when you’re signed in, a session cookie. Resend delivers sign-in emails. Lemon Squeezy handles payments and shares your email and subscription details with us.
 
-## Permissions explained  
-- `activeTab` – only after you click, to read the page.  
-- `scripting` – inject the export script.  
-- `storage` – save your preferences.  
-- Host permissions – limited to Gemini and AI Studio domains.
+**Usage analytics.** Reporting is off as of 14 December 2026. SaveChat checks our server for this setting. If enabled, SaveChat sends daily summaries to our server to improve features and reliability. These cover which tools people use and reuse, export duration ranges, errors and responses to upgrade offers.
 
-## Contact  
-If you have questions, email: hamzaw31@gmail.com
+Reports exclude chats, prompts, files, URLs, emails and account or installation IDs. A random code prevents duplicates. Cleanup removes totals older than 90 days. Our host, Railway, may log IP addresses.
+
+We use Google API data in accordance with Chrome’s [Limited Use requirements](https://developer.chrome.com/docs/webstore/program-policies/limited-use).
+
+[hamzaw31@gmail.com](mailto:hamzaw31@gmail.com)
